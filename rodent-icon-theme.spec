@@ -1,10 +1,10 @@
 Summary:	Icon theme Rodent for the Xfce Desktop
 Name:		rodent-icon-theme
 Version:	5.0
-Release:	4
+Release:	5
 License:	BSD
 Group:		Graphical desktop/Xfce
-URL:		https://www.xfce.org
+URL:		https://www.xfce.org/
 Source0:	http://sourceforge.net/projects/xffm/files/%{name}/%{name}-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
